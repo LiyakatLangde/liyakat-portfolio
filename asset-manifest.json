@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/liyakat-portfolio/static/css/main.795d640d.css",
+    "main.js": "/liyakat-portfolio/static/js/main.25b548c3.js",
+    "static/js/453.ad7768ec.chunk.js": "/liyakat-portfolio/static/js/453.ad7768ec.chunk.js",
+    "static/media/tiltbg2.jpg": "/liyakat-portfolio/static/media/tiltbg2.3d1dc2b5d1d84474802f.jpg",
+    "index.html": "/liyakat-portfolio/index.html",
+    "main.795d640d.css.map": "/liyakat-portfolio/static/css/main.795d640d.css.map",
+    "main.25b548c3.js.map": "/liyakat-portfolio/static/js/main.25b548c3.js.map",
+    "453.ad7768ec.chunk.js.map": "/liyakat-portfolio/static/js/453.ad7768ec.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.795d640d.css",
+    "static/js/main.25b548c3.js"
+  ]
+}
