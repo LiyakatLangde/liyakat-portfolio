@@ -22,7 +22,7 @@ const TiltEffect: React.FC = () => {
   return (
     <div className="min-h-screen w-full flex items-center justify-center text-white">
       <div
-        className="relative h-[50vh] w-[80vw] max-w-[500px] p-10 rounded-xl glass-effect card-hover"
+        className="relative h-[280px] w-[80vw] max-w-[500px] p-10 rounded-xl glass-effect card-hover"
         style={{ transform, transformStyle: 'preserve-3d', transition: 'transform 150ms ease-out' }}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
